@@ -4,7 +4,7 @@ Sistema web para registrar donaciones de alimentos, controlar inventario y venci
 
 - **Frontend:** React + Vite, react-router-dom, axios
 - **Backend:** Node.js + Express (ESM)
-- **Base de datos:** PostgreSQL (`pg`)
+- **Base de datos:** Supabase
 
 ;
 
