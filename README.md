@@ -16,12 +16,9 @@ cuando tengas los repositorios Frontend y Backend , dependiendo en q direccion d
 
 cd backend : cuando sepas la direccion del archivo
 luego:
-npm install
-npm run db:seed          # crea las tablas y carga los datos de ejemplo
+npm install         # crea las tablas y carga los datos de ejemplo
 npm run dev              # http://localhost:4000/api
-```
-
-
+``
 ### 3. Frontend
 ```bash
 cd frontend
@@ -29,13 +26,21 @@ cd frontend
 npm install
 npm run dev              # http://localhost:5173
 ```
+Para iniciar sesion estan lo siguientes datos tanto como donador ,admin y voluntario
 
-## Cuentas de ejemplo
-| Rol | Usuario / correo | Contraseña |
-|---|---|---|
-| Administrador | `admin` | `Admin123*` |
-| Voluntario | `voluntario1@correo.com`, `voluntario2@correo.com` | `Volun123*` |
-| Donador | `donador1@correo.com`, `donador2@correo.com`, `donador3@correo.com` | `Donador123*` |
+correo:admin@bancoalimentario.org
+usuario :admin
+contraseña:Admin123*
+
+voluntario
+correo:voluntario1@correo.com
+usuario :voluntario1
+contraseña:Volun123*
+
+donador
+correo:donador1@correo.com
+usuario :donador1
+contraseña:Donador123*
 
 ## Reglas de negocio (se validan en una sola transacción con `SELECT ... FOR UPDATE`)
 - **R1** No se entregan donaciones vencidas → 409.
