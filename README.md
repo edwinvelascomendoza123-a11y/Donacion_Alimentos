@@ -1,4 +1,4 @@
-# Banco Alimentario
+# Banco de Alimentos o donaciones
 
 Sistema web para registrar donaciones de alimentos, controlar inventario y vencimientos, gestionar solicitudes de ayuda y registrar entregas.
 
