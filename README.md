@@ -6,29 +6,26 @@ Sistema web para registrar donaciones de alimentos, controlar inventario y venci
 - **Backend:** Node.js + Express (ESM)
 - **Base de datos:** PostgreSQL (`pg`)
 
-## Requisitos
-- Node.js 18 o superior
-- PostgreSQL (en pgAdmin, servidor "Dona Alimentos", host `localhost`, puerto `5432`)
+;
 
 ## Instalación
 
-### 1. Base de datos
-Crea una base vacía llamada **ComparteDonacion** (en pgAdmin: clic derecho en Databases → Create → Database).
 
-### 2. Backend
-```bash
-cd backend
-cp .env.example .env     # edita DB_PASSWORD y JWT_SECRET
+##Instalar
+cuando tengas los repositorios Frontend y Backend , dependiendo en q direccion de tu disco lo coloques haras los siguientes 
+
+cd backend : cuando sepas la direccion del archivo
+luego:
 npm install
 npm run db:seed          # crea las tablas y carga los datos de ejemplo
 npm run dev              # http://localhost:4000/api
 ```
-`npm run db:init` crea solo las tablas (sin datos). El seed es idempotente: ejecutarlo de nuevo no duplica nada.
+
 
 ### 3. Frontend
 ```bash
 cd frontend
-cp .env.example .env
+
 npm install
 npm run dev              # http://localhost:5173
 ```
