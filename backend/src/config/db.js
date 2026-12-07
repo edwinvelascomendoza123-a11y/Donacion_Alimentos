@@ -1,3 +1,4 @@
+
 import 'dotenv/config';
 import pg from 'pg';
 
@@ -7,25 +8,25 @@ pg.types.setTypeParser(1700, (valor) => parseFloat(valor));
 pg.types.setTypeParser(20, (valor) => parseInt(valor, 10));
 
 export const pool = new pg.Pool({
-  host: process.env.DB_HOST || 'localhost',
-  port: Number(process.env.DB_PORT) || 5432,
-  database: process.env.DB_NAME || 'ComparteDonacion',
-  user: process.env.DB_USER || 'postgres',
-  password: process.env.DB_PASSWORD,
+  connectionString: process.env.DATABASE_URL,
+  ssl: {
+    rejectUnauthorized: false
+  }
 });
 
 pool.on('error', (error) => {
-  console.error('Error inesperado en la conexión a PostgreSQL:', error.message);
+  console.error('Error inesperado en la conexión a Supabase:', error.message);
 });
 
 export const verificarConexion = async () => {
   try {
     await pool.query('SELECT 1');
-    console.log(`Conectado a PostgreSQL (${process.env.DB_NAME || 'ComparteDonacion'})`);
+    console.log('Conectado correctamente a Supabase PostgreSQL');
   } catch (error) {
     console.error(
-      `No se pudo conectar a PostgreSQL. Revisa backend/.env y que la base "${process.env.DB_NAME || 'ComparteDonacion'}" exista. Detalle: ${error.message}`
+      `No se pudo conectar a Supabase. Revisa backend/.env. Detalle: ${error.message}`
     );
+    throw error;
   }
 };
 
