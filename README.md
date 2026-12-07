@@ -12,20 +12,13 @@ Sistema web para registrar donaciones de alimentos, controlar inventario y venci
 
 
 ##Instalar
-cuando tengas los repositorios Frontend y Backend , dependiendo en q direccion de tu disco lo coloques haras los siguientes 
+Con los repositorios Frontend y Backend 
 
-cd backend : cuando sepas la direccion del archivo
 luego:
-npm install         # crea las tablas y carga los datos de ejemplo
-npm run dev              # http://localhost:4000/api
+npm install      
+npm run dev      
 ``
 ### 3. Frontend
-```bash
-cd frontend
-
-npm install
-npm run dev              # http://localhost:5173
-```
 Para iniciar sesion estan lo siguientes datos tanto como donador ,admin y voluntario
 
 correo:admin@bancoalimentario.org
@@ -42,11 +35,11 @@ correo:donador1@correo.com
 usuario :donador1
 contraseña:Donador123*
 
-## Reglas de negocio (se validan en una sola transacción con `SELECT ... FOR UPDATE`)
-- **R1** No se entregan donaciones vencidas → 409.
-- **R2** No se entrega más que `cantidad_disponible` → 409.
-- **R3** No se repite entrega a la misma familia dentro de `DIAS_ENTRE_ENTREGAS` (15) → 409.
-- **R4** Alertas de vencimiento con `DIAS_ALERTA_VENCIMIENTO` (7); las vencidas se marcan automáticamente.
+## Reglas de negocio 
+-  No se entregan donaciones vencidas 
+-  No se entrega más que `cantidad_disponible` 
+-  No se repite entrega a la misma familia dentro de `DIAS_ENTRE_ENTREGAS` 
+-  Alertas de vencimiento con `DIAS_ALERTA_VENCIMIENTO` 
 
 ## Pruebas rápidas con los datos de ejemplo (voluntario1)
 - **Entrega válida:** familia *Mendoza Vargas* + *Arroz*, cantidad 5.
