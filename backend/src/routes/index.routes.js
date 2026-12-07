@@ -1,0 +1,22 @@
+import { Router } from 'express';
+import authRoutes from './auth.routes.js';
+import publicoRoutes from './publico.routes.js';
+import usuariosRoutes from './usuarios.routes.js';
+import donacionesRoutes from './donaciones.routes.js';
+import inventarioRoutes from './inventario.routes.js';
+import beneficiariosRoutes from './beneficiarios.routes.js';
+import solicitudesRoutes from './solicitudes.routes.js';
+import entregasRoutes from './entregas.routes.js';
+import reportesRoutes from './reportes.routes.js';
+
+const router = Router();
+router.use('/auth', authRoutes);
+router.use('/publico', publicoRoutes);
+router.use('/usuarios', usuariosRoutes);
+router.use('/donaciones', donacionesRoutes);
+router.use('/inventario', inventarioRoutes);
+router.use('/beneficiarios', beneficiariosRoutes);
+router.use('/solicitudes', solicitudesRoutes);
+router.use('/entregas', entregasRoutes);
+router.use('/reportes', reportesRoutes);
+export default router;
